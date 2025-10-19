@@ -1,0 +1,14 @@
+# ninja log v5
+3	769	7826045299830673	CMakeFiles/Class_Figure.dir/Figure/Figure.cpp.obj	3d3b66d938beaf03
+10	845	7826044895674924	CMakeFiles/Class_Figures.dir/Figure/Figure.cpp.obj	e845f2c8040698d
+6	866	7826074928723871	CMakeFiles/Class_Figure.dir/Triangle/Triangle.cpp.obj	17503c070094d77a
+38	797	7826078303084850	CMakeFiles/Class_Figure.dir/Quadrilateral/Quadrilateral.cpp.obj	b40b4a7f2011abaa
+31	800	7826078303084850	CMakeFiles/Class_Figure.dir/Isosceles_triangle/Isosceles_triangle.cpp.obj	2faec4fac8813f39
+34	802	7826078303146631	CMakeFiles/Class_Figure.dir/Equilateral_triangle/Equilateral_triangle.cpp.obj	7ec875fa55a0aef7
+51	805	7826078303146631	CMakeFiles/Class_Figure.dir/Parallelogram/Parallelogram.cpp.obj	e60344948a1769d0
+27	813	7826078303242456	CMakeFiles/Class_Figure.dir/Right_triangle/Right_triangle.cpp.obj	bfb6abf8013f380f
+42	830	7826078303434600	CMakeFiles/Class_Figure.dir/Rectangle/Rectangle.cpp.obj	8f06ff521569ee84
+30	620	7826078785638163	CMakeFiles/Class_Figure.dir/Rhombus/Rhombus.cpp.obj	89f0ced5896d69dd
+24	623	7826078785765648	CMakeFiles/Class_Figure.dir/Class_Figure.cpp.obj	efb5bdb63bfdb6e5
+28	624	7826078785795824	CMakeFiles/Class_Figure.dir/Square/Square.cpp.obj	d283df2588717f6e
+625	938	7826078788637603	Class_Figure.exe	b254bc9fdc77f7e7
